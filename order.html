@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html" class="active" aria-current="page">Order Online</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="dlv-root">
+    <h1 class="section-title">Order Online</h1>
+    <p class="dlv-intro">Choose your dishes, tell us where you are and we will bring them to your door in Freetown.</p>
+    <p class="dlv-status" id="dlv-status" role="status"></p>
+    <div class="dlv-layout">
+      <section class="dlv-menu" aria-label="Menu">
+        <div class="menu-tabs" id="dlv-tabs" role="group" aria-label="Menu categories">
+          <button type="button" data-otab="starters">Starters</button>
+          <button type="button" data-otab="mains">Mains</button>
+          <button type="button" data-otab="desserts">Desserts</button>
+          <button type="button" data-otab="wine">Wine</button>
+          <button type="button" data-otab="spirits">Other Alcohol</button>
+          <button type="button" data-otab="soft">Soft Drinks</button>
+        </div>
+        <div class="menu-tools">
+          <input type="search" id="dsearch" placeholder="Search the menu..." aria-label="Search the menu">
+        </div>
+        <p id="dlv-count" class="note" role="status"></p>
+        <div id="dlv-list"></div>
+      </section>
+
+      <aside class="dlv-side" id="dlv-basket" aria-label="Your basket and delivery details">
+        <h2>Your basket</h2>
+        <ul id="dlv-lines"></ul>
+        <span class="error" id="dlv-basket-error" aria-live="polite"></span>
+        <dl class="dlv-sums">
+          <div><dt>Items</dt><dd id="dlv-subtotal"></dd></div>
+          <div><dt>Delivery</dt><dd id="dlv-fee"></dd></div>
+          <div class="grand"><dt>Total</dt><dd id="dlv-total"></dd></div>
+        </dl>
+        <p class="dlv-hint" id="dlv-hint"></p>
+
+        <form id="dlv-form" novalidate>
+          <h2>Delivery details</h2>
+          <div class="form-group">
+            <label for="dname">Full name:</label>
+            <input type="text" id="dname" autocomplete="name">
+            <span class="error" id="dname-error" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="dphone">Phone number:</label>
+            <input type="tel" id="dphone" autocomplete="tel" placeholder="e.g. 076 123456">
+            <span class="error" id="dphone-error" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="darea">Delivery area:</label>
+            <select id="darea"></select>
+            <span class="error" id="darea-error" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="daddress">Address and nearest landmark:</label>
+            <textarea id="daddress" autocomplete="street-address" placeholder="Street, house number, a landmark we can find"></textarea>
+            <span class="error" id="daddress-error" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="dtime">Delivery time:</label>
+            <select id="dtime"></select>
+            <span class="error" id="dtime-error" aria-live="polite"></span>
+          </div>
+          <fieldset class="form-group dlv-pay">
+            <legend>Payment on delivery</legend>
+            <label><input type="radio" name="dpay" value="Cash on delivery" checked> Cash</label>
+            <label><input type="radio" name="dpay" value="Mobile money on delivery"> Mobile money (Orange Money / Afrimoney)</label>
+          </fieldset>
+          <div class="form-group">
+            <label for="dnotes">Note for the kitchen or rider (optional)</label>
+            <textarea id="dnotes" placeholder="Allergies, no onions, call when you arrive..."></textarea>
+          </div>
+          <div class="form-group dlv-age" id="dlv-age-box" hidden>
+            <label class="check"><input type="checkbox" id="dage"> My basket contains alcohol and I am 18 or older.</label>
+            <span class="error" id="dage-error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn confirm-btn">Place order</button>
+          <p class="success" id="dlv-ok" role="status" hidden></p>
+        </form>
+      </aside>
+    </div>
+    <button type="button" class="dlv-bar" id="dlv-bar" hidden></button>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/local-images.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>

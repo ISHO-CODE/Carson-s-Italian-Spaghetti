@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">Contact Us!</h1>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Trying to contact us? Use these!</h2>
+        <p><strong>Phone Number:</strong><br><a href="tel:073268562">0732 68562</a></p>
+        <p><strong>Our Email:</strong><br><a href="mailto:carsonsitalian@gmail.com">carsonsitalian@gmail.com</a></p>
+        <h2 class="spaced-sm">Trying to locate us?</h2>
+        <p>Wilkinson Road</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Wilkinson+Road+Freetown" target="_blank" rel="noopener" class="maps-btn">Google Maps</a>
+      </div>
+      <div class="contact-form-box">
+        <h2 class="box-title">Talk to us and let us know</h2>
+        <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" autocomplete="name">
+          <span class="error" id="name-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" autocomplete="email">
+          <span class="error" id="email-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="msg">Message</label>
+          <textarea id="msg"></textarea>
+          <span class="error" id="msg-error" aria-live="polite"></span>
+        </div>
+          <button type="submit" class="btn">Send Message</button>
+          <p class="success" id="contact-ok" role="status" hidden></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
