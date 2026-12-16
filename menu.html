@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">Our Menu</h1>
+    <div class="menu-tabs" role="group" aria-label="Menu categories">
+      <button type="button" data-tab="starters">Starters</button>
+      <button type="button" data-tab="mains">Mains</button>
+      <button type="button" data-tab="desserts">Desserts</button>
+      <button type="button" data-tab="drinks">Drinks</button>
+    </div>
+    <div class="menu-tabs sub" id="drink-tabs" role="group" aria-label="Drink types" hidden>
+      <button type="button" data-drink="wine">Alcoholic Wine</button>
+      <button type="button" data-drink="spirits">Other Alcoholic Beverages</button>
+      <button type="button" data-drink="soft">Non-Alcoholic Beverages</button>
+    </div>
+    <div class="menu-tools">
+      <input type="search" id="search" placeholder="Search the menu..." aria-label="Search the menu">
+      <select id="sort" aria-label="Sort by price">
+        <option value="">Menu order</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+      </select>
+    </div>
+    <p id="result-count" role="status"></p>
+    <p id="age-note" class="note" hidden>Alcohol is served to guests aged 18 and over. Please drink responsibly.</p>
+    <div id="menu-list"></div>
+    <p class="note">All prices are in new leones (NLe).</p>
+
+    <div class="order">
+      <div id="order-panel" hidden>
+        <h2>My Order</h2>
+        <ul id="order-lines"></ul>
+        <p class="total">Total: <strong id="order-total"></strong></p>
+        <a href="order.html" class="btn small">Order for delivery</a>
+        <a href="reservations.html" class="btn small">Reserve with this order</a>
+        <button type="button" id="order-clear">Clear</button>
+      </div>
+      <button type="button" class="btn" id="order-toggle" aria-expanded="false">My Order</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/local-images.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

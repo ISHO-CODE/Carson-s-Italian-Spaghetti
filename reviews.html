@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reviews.html" class="active" aria-current="page">Reviews</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">Customer Reviews</h1>
+    <div class="contact-grid">
+      <div class="contact-form-box">
+        <h2 class="box-title">Rate your visit</h2>
+        <form id="review-form" novalidate>
+        <div class="form-group">
+          <label for="rname">Your name</label>
+          <input type="text" id="rname" maxlength="40" autocomplete="name">
+          <span class="error" id="rname-error" aria-live="polite"></span>
+        </div>
+        <fieldset class="form-group">
+          <legend>Your rating</legend>
+          <div class="star-input">
+            <input type="radio" name="rating" id="s5" value="5"><label for="s5" title="5 star(s)"><span class="sr">5 stars</span>★</label>
+            <input type="radio" name="rating" id="s4" value="4"><label for="s4" title="4 star(s)"><span class="sr">4 stars</span>★</label>
+            <input type="radio" name="rating" id="s3" value="3"><label for="s3" title="3 star(s)"><span class="sr">3 stars</span>★</label>
+            <input type="radio" name="rating" id="s2" value="2"><label for="s2" title="2 star(s)"><span class="sr">2 stars</span>★</label>
+            <input type="radio" name="rating" id="s1" value="1"><label for="s1" title="1 star(s)"><span class="sr">1 stars</span>★</label>
+          </div>
+          <span class="error" id="rating-error" aria-live="polite"></span>
+        </fieldset>
+        <div class="form-group">
+          <label for="dish">Favourite dish (optional)</label>
+          <select id="dish"><option value="">Choose a dish</option></select>
+          <span class="error" id="dish-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="review-text">Your review <small id="chars">0/300</small></label>
+          <textarea id="review-text" maxlength="300"></textarea>
+          <span class="error" id="review-text-error" aria-live="polite"></span>
+        </div>
+          <button type="submit" class="btn confirm-btn">Post Review</button>
+          <p class="success" id="review-ok" role="status" hidden>Thank you! Your review has been posted.</p>
+        </form>
+      </div>
+      <div>
+        <div class="summary">
+          <div><strong id="avg">–</strong><span class="stars" id="avg-stars"></span><small id="total"></small></div>
+          <div id="bars"></div>
+        </div>
+        <select id="filter" aria-label="Filter reviews by rating">
+          <option value="0">All ratings</option><option value="5">5 stars</option><option value="4">4 stars</option>
+          <option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option>
+        </select>
+        <div id="review-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>
