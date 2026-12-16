@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>WELCOME TO<br>CARSON'S ITALIAN SPAGHETTI</h1>
+    <p class="tagline">Best in the City</p>
+    <a href="order.html" class="btn">Order Online</a>
+    <a href="reservations.html" class="btn">Book a Table Now</a>
+  </section>
+  <main>
+    <h2 class="section-title">Most Popular Options</h2>
+    <div class="popular-grid">
+      <a class="popular-card" href="menu.html#mains"><div class="photo"><img data-item="spaghetti-carbonara" alt="" width="500" height="320"></div><h3>Spaghetti Carbonara</h3><p>Classic Roman style</p><span class="price">NLe 220</span></a>
+      <a class="popular-card" href="menu.html#mains"><div class="photo"><img data-item="lasagne-al-forno" alt="" width="500" height="320"></div><h3>Lasagne al Forno</h3><p>House specialty</p><span class="price">NLe 260</span></a>
+      <a class="popular-card" href="menu.html#mains"><div class="photo"><img data-item="fettuccine-alfredo" alt="" width="500" height="320"></div><h3>Fettuccine Alfredo</h3><p>Rich &amp; creamy</p><span class="price">NLe 230</span></a>
+    </div>
+    <div class="center"><a href="menu.html" class="btn">View Full Menu</a></div>
+
+    <h2 class="section-title spaced">Explore Our Menu</h2>
+    <div class="cat-grid">
+      <a class="cat" href="menu.html#starters"><div class="photo"><img data-item="bruschetta-al-pomodoro" alt="" width="500" height="320"></div><span>Starters</span></a>
+      <a class="cat" href="menu.html#mains"><div class="photo"><img data-item="pizza-margherita" alt="" width="500" height="320"></div><span>Mains</span></a>
+      <a class="cat" href="menu.html#desserts"><div class="photo"><img data-item="tiramisu" alt="" width="500" height="320"></div><span>Desserts</span></a>
+      <a class="cat" href="menu.html#drinks"><div class="photo"><img data-item="aperol-spritz" alt="" width="500" height="320"></div><span>Drinks</span></a>
+    </div>
+
+    <div class="about-block spaced">
+      <div class="text">
+        <h2>Good Food, Good Company</h2>
+        <p>Pull up a chair with friends and family. Fresh pasta, stone-baked pizza and Italian drinks are served every day of the week.</p>
+        <a href="reviews.html" class="btn">Read &amp; Leave Reviews</a>
+      </div>
+      <img class="framed" src="images/dining.jpg" alt="Friends laughing over pizza and coffee">
+    </div>
+
+    <div class="info-row">
+      <div class="info-box">
+        <h3>Opening Hours</h3>
+        <p>Mon – Thu: 11:00 AM – 9:00 PM<br>
+           Fri – Sat: 11:00 AM – 10:30 PM<br>
+           Sunday: 12:00 PM – 8:00 PM</p>
+        <p id="open-status" role="status"></p>
+      </div>
+      <div class="info-box locate">
+        <div>
+          <h3>Locate Us</h3>
+          <p>Wilkinson Road<br>Phone: 0732 68562</p>
+          <a href="contact.html" class="btn small">Find Us</a>
+        </div>
+        <img src="images/city.jpg" alt="Freetown city lights at night">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/local-images.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
