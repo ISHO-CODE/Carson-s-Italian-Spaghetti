@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations | Carson's Italian Spaghetti</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="index.html" aria-label="Carson's Italian Spaghetti, back to home page"><img src="images/logo.png" width="400" height="400" alt="Carson's Italian Spaghetti logo"><span>Carson's Italian Spaghetti</span></a>
+      <button type="button" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="reservations.html" class="active" aria-current="page">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="reserve-box">
+      <h1>Reserve Your Own Table</h1>
+      <p class="sub">You are our priority</p>
+      <form id="reserve-form" novalidate>
+        <div class="form-group">
+          <label for="gname">Full name:</label>
+          <input type="text" id="gname" autocomplete="name">
+          <span class="error" id="gname-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone number:</label>
+          <input type="tel" id="phone" autocomplete="tel" placeholder="e.g. 076 123456">
+          <span class="error" id="phone-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="date">Date:</label>
+          <input type="date" id="date">
+          <span class="error" id="date-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="time">Time:</label>
+          <input type="time" id="time">
+          <span class="error" id="time-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="people">Number of People:</label>
+          <input type="number" id="people" min="1" max="12" placeholder="e.g. 2">
+          <span class="error" id="people-error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="request">Special Request (Optional)</label>
+          <textarea id="request" placeholder="Any special requests..."></textarea>
+          <span class="error" id="request-error" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn confirm-btn">Confirm</button>
+        <p class="success" id="reserve-ok" role="status" hidden></p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-line">
+      <strong>CIS</strong> | Wilkinson Road | 0732 68562
+    </div>
+    <div class="socials">
+      <span>TT</span>
+      <span>IG</span>
+      <span>X</span>
+    </div>
+  </footer>
+  <button type="button" class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/reservations.js"></script>
+</body>
+</html>
